@@ -1,0 +1,90 @@
+    <!DOCTYPE html>
+    <html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Sistema de Gestión</title>
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+    <body>
+        <h1>Sistema de Gestión</h1>
+        
+        <div class="seccion">
+            <h2>Sección Clientes</h2>
+            <div class="formulario-caja">
+                <h3 id="titulo-form-cli">Registrar Nuevo Cliente</h3>
+                <form id="form-cliente">
+                    <input type="text" id="cli-id" placeholder="ID" required>
+                    <input type="text" id="cli-nombre" placeholder="Nombre" required>
+                    <input type="text" id="cli-dir" placeholder="Dirección (Opcional)">
+                    <input type="text" id="cli-tel" placeholder="Teléfono (Opcional)">
+                    <input type="text" id="cli-ciudad" placeholder="Ciudad" required>
+                    <button type="submit" id="btn-cli">Guardar Cliente</button>
+                </form>
+            </div>
+            <h3>Despliegue de Clientes</h3>
+            <div id="tabla-clientes" class="contenedor-cajas">
+                <div class="fila-caja encabezado">
+                    <div class="celda-caja">ID</div>
+                    <div class="celda-caja">Nombre</div>
+                    <div class="celda-caja">Dirección</div>
+                    <div class="celda-caja">Teléfono</div>
+                    <div class="celda-caja">Ciudad</div>
+                    <div class="celda-caja">Acciones</div>
+                </div>
+                <div class="cuerpo-cajas"></div>
+            </div>
+        </div>
+
+        <div class="seccion">
+            <h2>Sección Productos</h2>
+            <div class="formulario-caja">
+                <h3 id="titulo-form-prod">Registrar Nuevo Producto</h3>
+                <form id="form-producto">
+                    <input type="text" id="prod-id" placeholder="ID" required>
+                    <input type="text" id="prod-nombre" placeholder="Nombre" required>
+                    <input type="text" id="prod-desc" placeholder="Descripción" required>
+                    <input type="number" id="prod-precio" placeholder="Precio" required>
+                    <button type="submit" id="btn-prod">Guardar Producto</button>
+                </form>
+            </div>
+            <h3>Despliegue de Productos</h3>
+            <div id="tabla-productos" class="contenedor-cajas">
+                <div class="fila-caja encabezado">
+                    <div class="celda-caja">ID</div>
+                    <div class="celda-caja">Nombre</div>
+                    <div class="celda-caja">Descripción</div>
+                    <div class="celda-caja">Precio</div>
+                    <div class="celda-caja">Acciones</div>
+                </div>
+                <div class="cuerpo-cajas"></div>
+            </div>
+        </div>
+
+        <div class="seccion">
+            <h2>Sección Ventas</h2>
+            <div class="formulario-caja">
+                <h3 id="titulo-form-vent">Registrar Nueva Venta</h3>
+                <form id="form-venta">
+                    <input type="text" id="vent-id" placeholder="ID" required>
+                    <input type="text" id="vent-cli" placeholder="ID Cliente" required>
+                    <input type="text" id="vent-prod" placeholder="ID Producto" required>
+                    <input type="number" id="vent-cant" placeholder="Cantidad" required>
+                    <button type="submit" id="btn-vent">Guardar Venta</button>
+                </form>
+            </div>
+            <h3>Despliegue de Ventas</h3>
+            <div id="tabla-ventas" class="contenedor-cajas">
+                <div class="fila-caja encabezado">
+                    <div class="celda-caja">ID</div>
+                    <div class="celda-caja">Cliente</div>
+                    <div class="celda-caja">Producto</div>
+                    <div class="celda-caja">Cantidad</div>
+                    <div class="celda-caja">Acciones</div>
+                </div>
+                <div class="cuerpo-cajas"></div>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+    </html>
